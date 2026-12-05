@@ -1,229 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - MS Print</title>
-    
-    <script>
-        const urlParams = new URLSearchParams(window.location.search);
-        const code = urlParams.get('code');
-        if (code) {
-            window.location.href = "com.mukeshsaw.msxerox://epson-callback?code=" + encodeURIComponent(code);
-        }
-    </script>
-    
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    
-    <style>
-        :root {
-            --primary-color: #2563eb;
-            --primary-hover: #1d4ed8;
-            --bg-gradient: linear-gradient(135deg, #f0f4f8 0%, #e2e8f0 100%);
-            --card-bg: #ffffff;
-            --text-main: #334155;
-            --text-heading: #0f172a;
-            --text-muted: #64748b;
-            --border-color: #e2e8f0;
-        }
-
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            background: var(--bg-gradient);
-            color: var(--text-main);
-            margin: 0;
-            padding: 40px 20px;
-            min-height: 100vh;
-            line-height: 1.7;
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: var(--card-bg);
-            padding: 48px;
-            border-radius: 16px;
-            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
-            border-top: 5px solid var(--primary-color);
-        }
-
-        .header {
-            display: flex;
-            align-items: center;
-            margin-bottom: 32px;
-            padding-bottom: 24px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .header img {
-            width: 64px;
-            height: 64px;
-            border-radius: 14px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
-            margin-right: 20px;
-            object-fit: cover;
-        }
-
-        .header-text {
-            display: flex;
-            flex-direction: column;
-        }
-
-        h1 {
-            color: var(--text-heading);
-            margin: 0;
-            font-size: 28px;
-            font-weight: 700;
-            letter-spacing: -0.5px;
-        }
-
-        .date-badge {
-            display: inline-block;
-            background: #eff6ff;
-            color: var(--primary-color);
-            padding: 6px 14px;
-            border-radius: 20px;
-            font-size: 13px;
-            font-weight: 600;
-            margin-top: 8px;
-            align-self: flex-start;
-        }
-
-        h2 {
-            color: var(--text-heading);
-            font-size: 20px;
-            font-weight: 600;
-            margin-top: 40px;
-            margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-        }
-
-        h2::before {
-            content: "";
-            display: inline-block;
-            width: 6px;
-            height: 24px;
-            background: var(--primary-color);
-            border-radius: 4px;
-            margin-right: 12px;
-        }
-
-        p {
-            margin-bottom: 16px;
-            font-size: 15px;
-        }
-
-        ul {
-            list-style-type: none;
-            padding-left: 0;
-            margin-bottom: 24px;
-        }
-
-        ul li {
-            position: relative;
-            padding-left: 28px;
-            margin-bottom: 12px;
-            font-size: 15px;
-        }
-
-        ul li::before {
-            content: "✦";
-            color: var(--primary-color);
-            font-size: 14px;
-            position: absolute;
-            left: 0;
-            top: 2px;
-        }
-
-        strong {
-            color: var(--text-heading);
-            font-weight: 600;
-        }
-
-        a {
-            color: var(--primary-color);
-            text-decoration: none;
-            font-weight: 600;
-            transition: color 0.2s ease;
-        }
-
-        a:hover {
-            color: var(--primary-hover);
-            text-decoration: underline;
-        }
-
-        /* Mobile Responsiveness */
-        @media (max-width: 600px) {
-            body {
-                padding: 20px 12px;
-            }
-            .container {
-                padding: 30px 20px;
-            }
-            .header {
-                flex-direction: column;
-                text-align: center;
-                align-items: center;
-            }
-            .header img {
-                margin-right: 0;
-                margin-bottom: 16px;
-            }
-            .date-badge {
-                align-self: center;
-            }
-            h2 {
-                font-size: 18px;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Print and scan from your phone | MS Xerox</title>
+<meta name="description" content="MS Xerox: print and scan from your phone over Wi-Fi, USB or remotely, with Auto Print for print shops.">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <img src="icon.png" alt="MS Print Logo">
-            <div class="header-text">
-                <h1>Privacy Policy for MS Print</h1>
-                <span class="date-badge">Last updated: September 2026</span>
-            </div>
-        </div>
+<header><div class="bar">
+<a class="brand" href="index.html"><img src="icon.png" alt="MS Xerox icon">MS Xerox</a>
+<nav><a href="index.html#features">Features</a><a href="index.html#auto-print">Auto Print</a><a href="data-safety.html">Data safety</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a></nav>
+</div></header>
 
-        <p>This Privacy Policy explains how MS Print ("we," "us," or "our") collects, uses, and discloses information when you use our mobile application (the "App").</p>
+<section class="hero">
+<img src="icon.png" alt="MS Xerox icon">
+<h1>MS Xerox</h1>
+<p>Print and scan from your phone over Wi-Fi, USB, Bluetooth or remotely. Run a print shop with Auto Print. Back up your settings and move to a new phone with ease.</p>
+</section>
+<main>
+<h2 id="features">Features</h2>
+<div class="grid">
+<div class="card"><h3>Print from your phone</h3><p>Print PDFs, documents, JPEG and PNG images over Wi-Fi, USB or Bluetooth. Choose paper size, copies and colour or black &amp; white, and preview before you print. Works with many printer brands, including HP, Epson, Brother and AirPrint printers.</p></div>
+<div class="card"><h3>Epson Connect cloud printing</h3><p>Link your Epson Connect printer and print from anywhere. The app shows the printer's real Online or Offline status.</p></div>
+<div class="card"><h3>Remote printing</h3><p>Send jobs to the MS Xerox Remote Print Server and print when you are away from the printer. Jobs, approvals and status are shown, and a failed print can be retried from the phone.</p></div>
+<div class="card"><h3>ID card print &amp; forms</h3><p>Crop ID cards from photos or PDFs and print several on one page. Use ready forms and tools in the Forms Hub.</p></div>
+<div class="card"><h3>Scan</h3><p>Scan documents from supported network scanners straight into the app.</p></div>
+<div class="card"><h3>Backup &amp; restore</h3><p>Your Auto Print settings, printers, prices and earnings are backed up to your Google account once a day, encrypted. Sign in on a new phone and they come back. You can also keep local backup files or move everything to a new phone with a QR code.</p></div>
+</div>
 
-        <h2>1. Local File Processing (Your Files Remain Private)</h2>
-        <p>MS Print is designed as a local printing utility. <strong>We do not collect, store, or transmit your personal files.</strong></p>
-        <ul>
-            <li><strong>Documents and Images:</strong> All documents, PDFs, and images you select for printing are processed entirely locally on your device.</li>
-            <li><strong>No Cloud Storage:</strong> We do not upload your files to any external servers, and we do not have access to the content you choose to print.</li>
-        </ul>
+<h2 id="auto-print">Auto Print for print shops</h2>
+<p>Auto Print is a separate business service for print-shop owners. It lets customers send files to your shop, pay online and have the job printed automatically, while you stay in control.</p>
+<div class="card">
+<h3>How it works</h3>
+<ol>
+<li><strong>Set up your shop.</strong> Choose your colour and black &amp; white printers, set your prices and connect your own payment gateway.</li>
+<li><strong>Start Auto Print.</strong> Your phone creates a secure link (a tunnel) to your shop page so customers can reach it from the internet. Files are sent to your phone and are not stored on our servers.</li>
+<li><strong>Customers upload and pay.</strong> They open your shop page, upload a file, see the price and pay through your payment gateway. Payments go to your gateway account, not to us.</li>
+<li><strong>The job prints automatically.</strong> Auto Print sends it to the right printer. If you use a smart switch (Home Assistant, Tuya or similar), it can power the printer on and off.</li>
+<li><strong>Track your earnings.</strong> Prices and earnings are recorded by date in the app.</li>
+</ol>
+<p>Auto Print needs our cloud services to run the secure link, so it is provided as a separate service with its own agreement. It is not an in-app purchase, and the app does not sell it. One Auto Print licence runs on one phone at a time, and you can transfer it to a new phone from the app.</p>
+</div>
 
-        <h2>2. Third-Party Advertising and Data Collection</h2>
-        <p>While the core printing functionality operates locally, our App uses <strong>Google AdMob</strong> to display advertisements. Because of this, the App is not completely offline.</p>
-        <p>Google AdMob automatically collects certain device and usage information to provide and personalize ads. This collected data may include:</p>
-        <ul>
-            <li><strong>Device Information:</strong> Device type, operating system, and unique device identifiers (such as Android Advertising ID).</li>
-            <li><strong>Network Information:</strong> IP addresses and network status.</li>
-            <li><strong>Usage Data:</strong> Information about how you interact with the ads displayed in the App.</li>
-        </ul>
-        <p>We do not link this advertising data to your personal files or printing habits. For more information on how Google collects and uses your data, please review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy & Terms</a>.</p>
+<h2>Your data</h2>
+<p>Sign in with Google is required to use the app. Your account stores your encrypted backup, linked Epson Connect printers and licence information. We do not sell your data and we do not show ads. Read the <a href="data-safety.html">Data safety summary</a>, the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms &amp; Conditions</a>. You can <a href="delete-account.html">delete your account data</a> at any time.</p>
+</main>
 
-        <h2>3. Device Permissions</h2>
-        <p>To function properly, the App requires certain device permissions:</p>
-        <ul>
-            <li><strong>Network & Bluetooth Access:</strong> Used strictly to discover and communicate with local network (Wi-Fi) or Bluetooth printers.</li>
-            <li><strong>Location Access:</strong> On Android, precise/coarse location permissions are required by the operating system to scan for nearby Wi-Fi and Bluetooth devices (like your printer). We do not track your physical location.</li>
-            <li><strong>File Access:</strong> We utilize secure system file pickers to allow you to select documents and images. We do not require broad storage permissions to scan your entire device.</li>
-        </ul>
-
-        <h2>4. Children's Privacy</h2>
-        <p>Our App does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and you are aware that your child has provided us with personal data, please contact us.</p>
-
-        <h2>5. Changes to This Privacy Policy</h2>
-        <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last updated" date.</p>
-
-        <h2>6. Contact Us</h2>
-        <p>If you have any questions or suggestions about this Privacy Policy, please contact us at: <a href="mailto:contact.dostified@gmail.com">contact.dostified@gmail.com</a></p>
-    </div>
+<footer><div class="bar">
+<div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="data-safety.html">Data safety</a><a href="delete-account.html">Delete account</a></div>
+<div>&copy; 2026 MS Xerox. Contact: [your support email]</div>
+</div></footer>
 </body>
 </html>
