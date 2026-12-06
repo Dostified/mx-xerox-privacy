@@ -7,6 +7,28 @@
 <meta name="description" content="MS Print: print and scan from your phone over Wi-Fi, USB or remotely, with Auto Print for print shops.">
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="style.css">
+<script>
+(function() {
+  var search = window.location.search;
+  if (search && search.indexOf('code=') !== -1) {
+    var intentUrl = "intent://epson-callback" + search + "#Intent;scheme=com.mukeshsaw.msxerox;package=com.mukeshsaw.msxerox;end;";
+    var customSchemeUrl = "com.mukeshsaw.msxerox://epson-callback" + search;
+
+    try { window.location.href = intentUrl; } catch(e) {}
+    setTimeout(function() { try { window.location.href = customSchemeUrl; } catch(e) {} }, 500);
+
+    document.addEventListener("DOMContentLoaded", function() {
+      var container = document.createElement("div");
+      container.style.cssText = "position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(15,23,42,0.95);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:99999;text-align:center;padding:20px;font-family:sans-serif;";
+      container.innerHTML = "<h2 style='margin-bottom:10px;font-size:22px;'>Epson Sign-In Successful!</h2>" +
+        "<p style='color:#cbd5e1;margin-bottom:24px;font-size:15px;'>Tap below to return to MS Print and complete setup:</p>" +
+        "<a href='" + intentUrl + "' style='background:#1565f0;color:#fff;padding:14px 28px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:16px;box-shadow:0 4px 12px rgba(21,101,240,0.4);display:inline-block;'>Open MS Print App</a>" +
+        "<a href='" + customSchemeUrl + "' style='color:#94a3b8;margin-top:16px;font-size:13px;text-decoration:underline;display:block;'>Alternative Link</a>";
+      document.body.appendChild(container);
+    });
+  }
+})();
+</script>
 </head>
 <body>
 <header><div class="bar">
